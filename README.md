@@ -6,7 +6,7 @@
 > *"Find out what is actually happening to this business, then say where the next five million should go."*
 
 ## Summary
-[Dashboard overview]
+![Dashboard overview](images/dashboard_overview.png)
 
 In FY2025 (1 July 2024 to 30 June 2025) Sizwe Coffee grew revenue 8.8% to **R480.0m**, but gross margin fell from **34.7% to 33.0%** and year-end debtors rose 47% (R60.3m to R88.6m). The management pack could not explain either, because every channel and segment looks much the same on gross margin.
 
